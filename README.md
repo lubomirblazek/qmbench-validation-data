@@ -1,13 +1,13 @@
 # QM Bench validation datasets
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24141790.svg)](https://doi.org/10.5281/zenodo.24141790)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24141789.svg)](https://doi.org/10.5281/zenodo.24141789)
 
 These files let anyone check the numbers behind https://qmbench.com/validation/ .
 Each `<case>.csv` is an input dataset exactly as used by the QM Bench validation harness.
 `expected-results.csv` lists the reference value for each statistic.
 
-Reference values were computed by the harness (validation/validate.py) on 2026-10-24 with Python 3.12.0,
-NumPy 2.5.4 and SciPy 1.18.1, or taken from published tables (AIAG SPC and MSA manuals, ISO 2859-1).
+Reference values were computed by the harness (validation/validate.py) on 2026-12-15 with Python 3.12.0,
+NumPy 2.5.5 and SciPy 1.18.1, or taken from published tables (AIAG SPC and MSA manuals, ISO 2859-1).
 The `source` column says which one applies to each row.
 
 ## expected-results.csv
@@ -58,9 +58,14 @@ runs the QM Bench engine and asserts each row of expected-results.csv.
 
 Datasets are free to reuse with attribution.
 
-Cite as: QM Bench validation datasets (2026-10-24), https://qmbench.com/validation/
+Cite as: QM Bench validation datasets (2026-12-15), https://qmbench.com/validation/
 
 ## License and citation
 
-CC BY 4.0, see LICENSE.md. How to cite: see CITATION.cff, or: Blažek, Ľ. (2026). QM Bench validation datasets for quality engineering calculations (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24141790
+CC BY 4.0, see LICENSE.md. How to cite: see CITATION.cff, or: Blažek, Ľ. (2026). QM Bench validation datasets for quality engineering calculations (v1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24141789
 Web version and live tools: https://qmbench.com/validation/
+
+## Changes
+
+- v1.1.0 (2026-12-16): Cpm reference value now uses the Minitab formula, sigma = sqrt(sum((x - T)^2) / N) (1.2537 → 1.1176); reference values recomputed with NumPy 2.5.5.
+- v1.0.0 (2026-11-11): first release.
